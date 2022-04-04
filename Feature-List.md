@@ -25,7 +25,6 @@
 ### Logged in users can filter task by category:
 *    Time-frame label (urgent, flexible, important, lucrative, past-due(hidden?)) 
 *    Contacts
-*    Locations
 ## 7. Production and ReadMe
 * Brief explanation of what the app is and does.
 * How to start a development environment.
