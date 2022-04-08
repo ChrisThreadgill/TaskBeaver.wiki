@@ -27,16 +27,15 @@ Acceptance Criteria:
 
 ### Read
 
-- As a logged-in user, I will be brought to the project that is due the closest.
-- As a logged-in user, I can navigate to a project I specifically choose in a menu and is organized the project due date.
+- As a logged-in user, I will be shown the project with the closest due date.
+- As a logged-in user, I can navigate to a project I specifically choose in a menu that is organized by the project due date.
 - As a logged-in user, I will be able to see all the tasks under the project.
 - As a logged-in user, I can see a create contact button to add contacts.
 
 Acceptance Criteria:
 
+- There is a menu that shows all the user's projects that the user owns.
 - There is a display showing the project that is the closest due date.
-- It will only show the projects that the user owns.
-- There is a menu that shows all the user's projects.
 
 ### Create
 
@@ -44,8 +43,9 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-- There will be a button at the bottom to create a project.
+- There will be a button at the bottom to create a project form.
 - The form will validate certain requirements.
+- Once all the details that are required are filled, there is a submit button to create the project.
 
 ### Update
 
@@ -75,7 +75,7 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 
-- There will be a clickable nav bar separating in-progress task and completed task.
+- There will be a clickable nav bar separating in-progress tasks and completed tasks.
 - The user will only see the task title, edit button, delete button, and completed check box.
 
 ### Create
