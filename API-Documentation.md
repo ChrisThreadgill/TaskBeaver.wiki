@@ -1,3 +1,10 @@
-[API-documentation.md](https://github.com/ChrisThreadgill/StudentTaskListProject/files/8455819/API-documentation.md)
-[Front-End-Routes.md](https://github.com/ChrisThreadgill/StudentTaskListProject/files/8455820/Front-End-Routes.md)
+API Routes
 
+This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
+
+## Posts
+* A logged in user may delete their own posts without causing a redirect or refresh
+  * ```DELETE /posts/:id```
+
+* A logged in user may update their own posts without causing a redirect or refresh
+  * ```PUT /posts/:id```
