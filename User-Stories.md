@@ -1,8 +1,8 @@
-# Login/Create User
+# 1. Login/Create User
 
 ### Read
 
-- As a new user, I will automatically navigate to the login or sign-up page upon requesting the home url.
+- As a new user, I will automatically navigate to the login or sign-up page upon requesting the home URL.
 - As a new user, if I have not entered valid credentials the application will inform me that my credentials are invalid.
 - Upon successful login, I will be able to see all of my projects ordered by the due date.
 
